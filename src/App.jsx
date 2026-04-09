@@ -20,12 +20,17 @@ function App() {
       <AtualizarOcupacao />
       <BuscaSegura />
       <CaixaVermelha />
+      <CartaoUsuario />
       <Catalogo />
+      <ContadorTravado />
       <DepositoDuplo />
+      <ListagemAntiga />
+      <ListaInvisivel />
       <Mural />
       <PainelAlunos />
       <PainelVip />
       <PuxadorInfinito />
+      <TitulosDuplos />
     </>
       
   
